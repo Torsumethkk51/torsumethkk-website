@@ -1,0 +1,130 @@
+.about-content {
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.section-title {
+  font-size: 36px;
+  color: #1f2328;
+  margin-bottom: 10px;
+}
+
+.code-container {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgba(149, 157, 165, 0.15);
+  margin-top: 20px;
+}
+
+.text-editor, .output-console {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.text-editor {
+  border-right: 1px solid #d0d7de;
+}
+
+.editor-head, .console-head {
+  background: #f6f8fa;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.editor-head p, .console-head p {
+  margin: 0;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  color: #57606a;
+  font-weight: 600;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.editor-code, .console-code {
+  padding: 24px;
+  font-family: 'Google Sans Code', 'Fira Code', monospace;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 400px;
+}
+
+.editor-code pre, .console-code pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* Syntax Highlighting */
+.keyword { color: #cf222e; font-weight: 600; }
+.string { color: #0a3069; }
+.number { color: #0550ae; }
+.class-name { color: #953800; }
+
+.output-console {
+  background: #fafafa;
+}
+
+.console-code pre {
+  color: #1a7f37;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Responsive Box Model Adjustments */
+@media (max-width: 992px) {
+  .about-content {
+    width: 90%;
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .code-container {
+    flex-direction: column;
+  }
+
+  .text-editor {
+    border-right: none;
+    border-bottom: 1px solid #d0d7de;
+  }
+
+  .editor-code, .console-code {
+    min-height: auto;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-content {
+    width: 95%;
+  }
+  
+  .editor-code, .console-code {
+    font-size: 12px;
+    padding: 15px;
+  }
+}

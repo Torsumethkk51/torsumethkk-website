@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torsumethkk</title>
+</head>
+
+<body>
+  <header id="header">
+    <nav id="navigation-tab">
+      <button class="nav-link nav-link-active" id="go-home" onclick="goToSection('home')">
+        <i class="fa-solid fa-house"></i>
+      </button>
+      <button class="nav-link" id="go-about" onclick="goToSection('about')">
+        <i class="fa-solid fa-circle-info"></i>
+      </button>
+      <button class="nav-link" id="go-contact" onclick="goToSection('contact')">
+        <i class="fa-solid fa-phone"></i>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="content-section">
+      <div class="home-content">
+        <div>
+          <p>Hello!</p>
+          <div class="home-title">
+            <p>I'm</p>
+            <div class="home-titles" id="home-titles">
+              <h1 id="current-title">Torsumethkk</h1>
+            </div>
+          </div>
+        </div>
+        <div class="home-description">
+          <p class="home-job">a Fullstack Developer</p>
+          <p class="home-introdution">
+            Building for the web is a perfect blend of creativity and logical problem-solving. With two years of
+            frontend expertise and a growing passion for backend development, I find a unique joy in architecting server
+            flows and the art of database design.
+          </p>
+        </div>
+        <div class="home-cta-button">
+          <button class="btn btn-primary" onclick="goToSection('about')">
+            About Me
+          </button>
+          <button class="btn btn-neutral" onclick="goToSection('contact')">
+            Contact Me
+          </button>
+        </div>
+        <div class="home-profile-image">
+          <img src="img/profile.webp" alt="Torsumethkk profile image">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <div class="about-content">
+        <p class="section-subtitle">Who am I?</p>
+        <h2 class="section-title">About me</h2>
+
+        <div class="code-container">
+          <div class="text-editor">
+            <div class="editor-head">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <p>about-me.js</p>
+            </div>
+            <div class="editor-code">
+              <pre><span class="keyword">class</span> <span class="class-name">Torsumethkk</span> {</pre>
+              <pre>  name = <span class="string">"Sumeth Kaewkatechadaporn"</span>;</pre>
+              <pre>  aka = <span class="string">"Torsumethkk"</span>;</pre>
+              <pre>  age = <span class="number">17</span>;</pre>
+              <pre>  role = <span class="string">"Fullstack Developer"</span>;</pre>
+              <pre>  experience = <span class="string">"2 years in Frontend"</span>;</pre>
+              <pre>  startedAt = <span class="number">14</span>;</pre>
+              <pre>  love = <span class="string">"Coding"</span>;</pre>
+              <pre> </pre>
+              <pre>  introduce() {</pre>
+              <pre>    <span class="keyword">return</span> [</pre>
+              <pre>      `Hello! I'm ${this.name}, but you can call me ${this.aka}.`,</pre>
+              <pre>      `I'm ${this.age} years old and I live in Bangkok, Thailand.`,</pre>
+              <pre>      `I am a ${this.role} with ${this.experience} and growing passion for backend.`,</pre>
+              <pre>      `I started at ${this.startedAt}. It's very fun everytime I code it!`,</pre>
+              <pre>      `Currently building the future, one line at a time. 🚀`</pre>
+              <pre>    ];</pre>
+              <pre>  }</pre>
+              <pre>}</pre>
+            </div>
+          </div>
+
+          <div class="output-console">
+            <div class="console-head">
+              <p>Console Output</p>
+            </div>
+            <div class="console-code">
+              <pre>> Hello! I'm Sumeth Kaewkatechadaporn, but you can call me Torsumethkk.</pre>
+              <pre>> I'm 17 years old and I live in Bangkok, Thailand.</pre>
+              <pre>> I am a Fullstack Developer with 2 years in Frontend and growing passion for backend.</pre>
+              <pre>> I started at 14. It's very fun everytime I code it!</pre>
+              <pre>> Currently building the future, one line at a time. 🚀</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section">
+      <div class="contact-content">
+        <p class="section-subtitle">Get in touch</p>
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-grid">
+          <a href="https://github.com/Torsumethkk51" target="_blank" class="contact-card">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+            <p>Torsumethkk51</p>
+          </a>
+
+          <a href="https://www.facebook.com/Torlol46864?locale=th_TH" target="_blank" class="contact-card">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Facebook</span>
+            <p>Sumeth Kaewkatechadaporn</p>
+          </a>
+
+          <a href="mailto:torsumethkk@gmail.com" class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Email</span>
+            <p>torsumethkk@gmail.com</p>
+          </a>
+
+          <a href="tel:+66842145498" class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <span>Phone</span>
+            <p>084-214-5498</p>
+          </a>
+
+          <a href="https://line.me/ti/p/~@story12el" target="_blank" class="contact-card">
+            <i class="fa-brands fa-line"></i>
+            <span>Line ID</span>
+            <p>@story12el</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Torsumethkk</h3>
+          <p>Fullstack Developer based in Bangkok, Thailand.</p>
+        </div>
+        <div class="footer-links">
+          <button onclick="goToSection('home')">Home</button>
+          <button onclick="goToSection('about')">About</button>
+          <button onclick="goToSection('contact')">Contact</button>
+        </div>
+      </div>
+      
+      <hr class="footer-divider">
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Torsumethkk. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/Torsumethkk51" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.facebook.com/Torlol46864?locale=th_TH" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
